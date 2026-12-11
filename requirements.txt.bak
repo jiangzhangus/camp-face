@@ -1,0 +1,18 @@
+# requests==2.32.5
+# openai==1.77.0
+# langchain==0.3.23
+# langchain-ibm==0.3.10
+# langchain-openai==0.3.16
+# langchain-community==0.3.16
+# imgbeddings==0.1.0
+
+# face_recognition_models imports pkg_resources at runtime.
+setuptools<82
+numpy
+Pillow
+pillow-heif
+dlib==20.0.0
+opencv-python>=4.11
+face_recognition_models==0.3.0
+face-recognition==1.3.0
+pyinstaller
